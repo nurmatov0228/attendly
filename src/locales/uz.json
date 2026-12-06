@@ -1,0 +1,10 @@
+{
+    "layout": {
+        "title": "Attendly",
+        "subtitle": "Talabalar davomati"
+    },
+    "home": {
+        "title": "Davomat olish",
+        "empty": "Hozircha ma'lumot topilmadi"
+    }
+}

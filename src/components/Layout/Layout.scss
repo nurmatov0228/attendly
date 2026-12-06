@@ -1,0 +1,84 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 32px;
+    background: $color-white;
+    border-bottom: 1px solid $color-border;
+
+    @include md {
+      padding: 12px 16px;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__logo-icon {
+    font-size: 28px;
+    color: $color-primary;
+  }
+
+  &__title {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  &__subtitle {
+    font-size: 13px;
+    color: $color-text-light;
+
+    @include sm {
+      display: none;
+    }
+  }
+
+  &__langs {
+    display: flex;
+    gap: 6px;
+  }
+
+  &__lang {
+    padding: 6px 12px;
+    border-radius: $radius-sm;
+    border: 1px solid $color-border;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &--active {
+      background: $color-primary;
+      border-color: $color-primary;
+      color: $color-white;
+    }
+  }
+
+  &__main {
+    flex: 1;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 32px;
+
+    @include md {
+      padding: 16px;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+@use "variables" as *;
+@use "reset";
+
+body {
+  font-family: $font-main;
+  background: $color-bg;
+  color: $color-text;
+  font-size: 16px;
+  line-height: 1.5;
+}
