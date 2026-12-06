@@ -110,5 +110,39 @@
             "empty": "No lessons today"
         }
     },
-    "language": "Language"
+    "language": "Language",
+    "attendance": {
+        "title": "Take attendance",
+        "subtitle": "Choose a group, subject and date, then mark the students",
+        "filters": {
+            "group": "Group",
+            "subject": "Subject",
+            "date": "Date",
+            "markAll": "All present"
+        },
+        "table": {
+            "number": "№",
+            "student": "Student",
+            "status": "Status",
+            "note": "Note",
+            "notePlaceholder": "Add a note"
+        },
+        "status": {
+            "present": "Present",
+            "absent": "Absent",
+            "late": "Late",
+            "excused": "Excused"
+        },
+        "pagination": {
+            "info": "{{from}}–{{to}} / {{total}} students",
+            "prev": "Previous page",
+            "next": "Next page"
+        },
+        "total": "Total {{value}} students",
+        "save": "Save",
+        "saving": "Saving...",
+        "saved": "Saved",
+        "saveError": "Could not save attendance",
+        "empty": "There are no students in this group"
+    }
 }

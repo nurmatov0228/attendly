@@ -4,6 +4,7 @@ import Dashboard from "./pages/Dashboard/Dashboard";
 import MainLayout from "./components/Layout/MainLayout";
 import ProtectedRoute from "./routes/ProtectedRoute";
 import PublicRoute from "./routes/PublicRoute";
+import Attendance from "./pages/Attendance/Attendance";
 
 const App = () => (
     <Routes>
@@ -18,6 +19,7 @@ const App = () => (
                     element={<Navigate to="/dashboard" replace />}
                 />
                 <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/attendance" element={<Attendance />} />
                 {/* keyingi sahifalar: /attendance, /reports, /groups, /students */}
             </Route>
         </Route>

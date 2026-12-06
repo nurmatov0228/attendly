@@ -110,5 +110,39 @@
             "empty": "Bugun darslar yo'q"
         }
     },
-    "language": "Tilni tanlash"
+    "language": "Tilni tanlash",
+    "attendance": {
+        "title": "Davomat olish",
+        "subtitle": "Guruh, fan va sanani tanlab, talabalarni belgilang",
+        "filters": {
+            "group": "Guruh",
+            "subject": "Fan",
+            "date": "Sana",
+            "markAll": "Hammasi keldi"
+        },
+        "table": {
+            "number": "№",
+            "student": "Talaba",
+            "status": "Holat",
+            "note": "Izoh",
+            "notePlaceholder": "Izoh qo'shish"
+        },
+        "status": {
+            "present": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi",
+            "excused": "Sababli"
+        },
+        "pagination": {
+            "info": "{{from}}–{{to}} / {{total}} talaba",
+            "prev": "Oldingi sahifa",
+            "next": "Keyingi sahifa"
+        },
+        "total": "Jami {{value}} talaba",
+        "save": "Saqlash",
+        "saving": "Saqlanmoqda...",
+        "saved": "Saqlandi",
+        "saveError": "Saqlashda xatolik yuz berdi",
+        "empty": "Bu guruhda talabalar yo'q"
+    }
 }
