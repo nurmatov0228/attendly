@@ -1,13 +1,15 @@
 import { useRef } from "react";
 import { Outlet } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { FiCheckSquare } from "react-icons/fi";
+import { FiCheckSquare, FiLogOut } from "react-icons/fi";
+import { useAuth } from "../../context/AuthContext";
 import "./Layout.scss";
 
 const languages = ["uz", "en", "ru"];
 
 const Layout = () => {
     const { t, i18n } = useTranslation();
+    const { user, logout } = useAuth();
     const layoutRef = useRef(null);
 
     return (
@@ -23,21 +25,36 @@ const Layout = () => {
                     </div>
                 </div>
 
-                <div className="layout__langs">
-                    {languages.map((lng) => (
-                        <button
-                            key={lng}
-                            type="button"
-                            className={`layout__lang ${
-                                i18n.language === lng
-                                    ? "layout__lang--active"
-                                    : ""
-                            }`}
-                            onClick={() => i18n.changeLanguage(lng)}
-                        >
-                            {lng.toUpperCase()}
-                        </button>
-                    ))}
+                <div className="layout__actions">
+                    <div className="layout__langs">
+                        {languages.map((lng) => (
+                            <button
+                                key={lng}
+                                type="button"
+                                className={`layout__lang ${
+                                    i18n.language === lng
+                                        ? "layout__lang--active"
+                                        : ""
+                                }`}
+                                onClick={() => i18n.changeLanguage(lng)}
+                            >
+                                {lng.toUpperCase()}
+                            </button>
+                        ))}
+                    </div>
+
+                    {user?.fullName && (
+                        <span className="layout__user">{user.fullName}</span>
+                    )}
+
+                    <button
+                        type="button"
+                        className="layout__logout"
+                        onClick={logout}
+                    >
+                        <FiLogOut />
+                        <span>{t("layout.logout")}</span>
+                    </button>
                 </div>
             </header>
 

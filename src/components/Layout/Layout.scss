@@ -81,4 +81,43 @@
       padding: 16px;
     }
   }
+
+    &__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__user {
+    font-size: 14px;
+    font-weight: 500;
+    color: $color-text-light;
+
+    @include md {
+      display: none;
+    }
+  }
+
+  &__logout {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    transition: all 0.2s ease;
+
+    &:hover {
+      color: $color-danger;
+      border-color: $color-danger;
+    }
+
+    @include sm {
+      span {
+        display: none;
+      }
+    }
+  }
 }

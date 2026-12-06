@@ -1,10 +1,48 @@
 {
     "layout": {
         "title": "Attendly",
-        "subtitle": "Talabalar davomati"
+        "subtitle": "Talabalar davomati",
+        "logout": "Chiqish"
     },
     "home": {
         "title": "Davomat olish",
         "empty": "Hozircha ma'lumot topilmadi"
+    },
+    "login": {
+        "brand": "Davomat",
+        "title": "Xush kelibsiz",
+        "subtitle": "Tizimga kirish uchun login va parolingizni kiriting",
+        "loginLabel": "Login",
+        "loginPlaceholder": "Loginingizni kiriting",
+        "passwordLabel": "Parol",
+        "showPassword": "Parolni ko'rsatish",
+        "hidePassword": "Parolni yashirish",
+        "remember": "Meni eslab qol",
+        "forgot": "Parolni unutdingizmi?",
+        "submit": "Kirish",
+        "loading": "Kirilmoqda...",
+        "help": "Kirishda muammo bo'lsa, administratorga murojaat qiling.",
+        "errors": {
+            "loginRequired": "Loginingizni kiriting",
+            "passwordRequired": "Parolingizni kiriting",
+            "invalid": "Login yoki parol noto'g'ri",
+            "network": "Serverga ulanib bo'lmadi",
+            "server": "Serverda xatolik yuz berdi, keyinroq urinib ko'ring"
+        },
+        "promo": {
+            "title": "Davomatni bir necha daqiqada belgilang",
+            "text": "Guruhlar, talabalar va hisobotlar bir joyda."
+        },
+        "preview": {
+            "group": "{{name}} guruhi",
+            "lesson": "Web dasturlash, 08:30",
+            "allPresent": "Hammasi keldi",
+            "save": "Saqlash"
+        },
+        "status": {
+            "present": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi"
+        }
     }
 }

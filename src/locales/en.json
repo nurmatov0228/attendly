@@ -1,10 +1,48 @@
 {
     "layout": {
         "title": "Attendly",
-        "subtitle": "Student attendance"
+        "subtitle": "Student attendance",
+        "logout": "Log out"
     },
     "home": {
         "title": "Take attendance",
         "empty": "No data found yet"
+    },
+    "login": {
+        "brand": "Attendance",
+        "title": "Welcome back",
+        "subtitle": "Enter your login and password to sign in",
+        "loginLabel": "Login",
+        "loginPlaceholder": "Enter your login",
+        "passwordLabel": "Password",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "remember": "Remember me",
+        "forgot": "Forgot password?",
+        "submit": "Sign in",
+        "loading": "Signing in...",
+        "help": "If you have trouble signing in, contact your administrator.",
+        "errors": {
+            "loginRequired": "Enter your login",
+            "passwordRequired": "Enter your password",
+            "invalid": "Incorrect login or password",
+            "network": "Could not connect to the server",
+            "server": "Server error, please try again later"
+        },
+        "promo": {
+            "title": "Take attendance in just a few minutes",
+            "text": "Groups, students and reports in one place."
+        },
+        "preview": {
+            "group": "Group {{name}}",
+            "lesson": "Web development, 08:30",
+            "allPresent": "All present",
+            "save": "Save"
+        },
+        "status": {
+            "present": "Present",
+            "absent": "Absent",
+            "late": "Late"
+        }
     }
 }
