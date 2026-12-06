@@ -1,29 +1,29 @@
 import { Navigate, Route, Routes } from "react-router-dom";
-import Layout from "./components/Layout/Layout";
-import Home from "./pages/Home/Home";
 import Login from "./pages/Login/Login";
+import Dashboard from "./pages/Dashboard/Dashboard";
+import MainLayout from "./components/Layout/MainLayout";
 import ProtectedRoute from "./routes/ProtectedRoute";
 import PublicRoute from "./routes/PublicRoute";
 
-const App = () => {
-    return (
-        <Routes>
-            {/* Ochiq sahifalar (kirmaganlar uchun) */}
-            <Route element={<PublicRoute />}>
-                <Route path="/login" element={<Login />} />
-            </Route>
+const App = () => (
+    <Routes>
+        <Route element={<PublicRoute />}>
+            <Route path="/login" element={<Login />} />
+        </Route>
 
-            {/* Yopiq sahifalar (kirganlar uchun) */}
-            <Route element={<ProtectedRoute />}>
-                <Route path="/" element={<Layout />}>
-                    <Route index element={<Home />} />
-                </Route>
+        <Route element={<ProtectedRoute />}>
+            <Route element={<MainLayout />}>
+                <Route
+                    path="/"
+                    element={<Navigate to="/dashboard" replace />}
+                />
+                <Route path="/dashboard" element={<Dashboard />} />
+                {/* keyingi sahifalar: /attendance, /reports, /groups, /students */}
             </Route>
+        </Route>
 
-            {/* Noma'lum manzil bo'lsa bosh sahifaga */}
-            <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
-    );
-};
+        <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+);
 
 export default App;

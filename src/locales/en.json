@@ -1,13 +1,4 @@
 {
-    "layout": {
-        "title": "Attendly",
-        "subtitle": "Student attendance",
-        "logout": "Log out"
-    },
-    "home": {
-        "title": "Take attendance",
-        "empty": "No data found yet"
-    },
     "login": {
         "brand": "Attendance",
         "title": "Welcome back",
@@ -44,5 +35,80 @@
             "absent": "Absent",
             "late": "Late"
         }
-    }
+    },
+    "layout": {
+        "nav": {
+            "dashboard": "Dashboard",
+            "takeAttendance": "Take attendance",
+            "reports": "Reports",
+            "groups": "Groups",
+            "students": "Students",
+            "logout": "Log out"
+        },
+        "roles": { "teacher": "Teacher" },
+        "notifications": "Notifications",
+        "noNotifications": "No new notifications"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "dateFormat": "{{weekday}}, {{month}} {{day}}, {{year}}",
+        "weekdays": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+        ],
+        "months": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ],
+        "empty": "No data yet",
+        "stats": {
+            "today": "Today's attendance",
+            "todayNote": "{{value}}% higher than yesterday",
+            "total": "Total students",
+            "totalNote": "In {{value}} groups",
+            "absent": "Absent",
+            "absentNote": "{{value}} fewer than yesterday",
+            "late": "Late",
+            "lateNote": "Same as yesterday"
+        },
+        "chart": {
+            "title": "Weekly attendance",
+            "subtitle": "Percentage of students present each day",
+            "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+        },
+        "absentees": {
+            "title": "Frequently absent",
+            "subtitle": "This month",
+            "times": "{{value}} times"
+        },
+        "lessons": {
+            "title": "Today's lessons",
+            "action": "Take attendance",
+            "time": "Time",
+            "group": "Group",
+            "subject": "Subject",
+            "attendance": "Attendance",
+            "status": "Status",
+            "pending": "Pending",
+            "marked": "Marked",
+            "unmarked": "Not marked",
+            "empty": "No lessons today"
+        }
+    },
+    "language": "Language"
 }

@@ -1,13 +1,4 @@
 {
-    "layout": {
-        "title": "Attendly",
-        "subtitle": "Talabalar davomati",
-        "logout": "Chiqish"
-    },
-    "home": {
-        "title": "Davomat olish",
-        "empty": "Hozircha ma'lumot topilmadi"
-    },
     "login": {
         "brand": "Davomat",
         "title": "Xush kelibsiz",
@@ -44,5 +35,80 @@
             "absent": "Kelmadi",
             "late": "Kech qoldi"
         }
-    }
+    },
+    "layout": {
+        "nav": {
+            "dashboard": "Dashboard",
+            "takeAttendance": "Davomat olish",
+            "reports": "Hisobot",
+            "groups": "Guruhlar",
+            "students": "Talabalar",
+            "logout": "Chiqish"
+        },
+        "roles": { "teacher": "O'qituvchi" },
+        "notifications": "Bildirishnomalar",
+        "noNotifications": "Yangi bildirishnoma yo'q"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "dateFormat": "{{weekday}}, {{day}}-{{month}} {{year}}",
+        "weekdays": [
+            "Yakshanba",
+            "Dushanba",
+            "Seshanba",
+            "Chorshanba",
+            "Payshanba",
+            "Juma",
+            "Shanba"
+        ],
+        "months": [
+            "yanvar",
+            "fevral",
+            "mart",
+            "aprel",
+            "may",
+            "iyun",
+            "iyul",
+            "avgust",
+            "sentabr",
+            "oktabr",
+            "noyabr",
+            "dekabr"
+        ],
+        "empty": "Hozircha ma'lumot yo'q",
+        "stats": {
+            "today": "Bugungi davomat",
+            "todayNote": "Kechagidan {{value}}% yuqori",
+            "total": "Jami talabalar",
+            "totalNote": "{{value}} ta guruhda",
+            "absent": "Kelmaganlar",
+            "absentNote": "Kechagidan {{value}} ta kam",
+            "late": "Kech qolganlar",
+            "lateNote": "Kechagidek"
+        },
+        "chart": {
+            "title": "Haftalik davomat",
+            "subtitle": "Har kuni kelganlar foizi",
+            "days": ["Dush", "Sesh", "Chor", "Pay", "Jum", "Shan"]
+        },
+        "absentees": {
+            "title": "Ko'p qoldirayotganlar",
+            "subtitle": "Shu oy bo'yicha",
+            "times": "{{value}} marta"
+        },
+        "lessons": {
+            "title": "Bugungi darslar",
+            "action": "Davomat olish",
+            "time": "Vaqt",
+            "group": "Guruh",
+            "subject": "Fan",
+            "attendance": "Davomat",
+            "status": "Holat",
+            "pending": "Kutilmoqda",
+            "marked": "Belgilangan",
+            "unmarked": "Belgilanmagan",
+            "empty": "Bugun darslar yo'q"
+        }
+    },
+    "language": "Tilni tanlash"
 }

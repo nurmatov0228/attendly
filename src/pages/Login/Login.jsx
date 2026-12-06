@@ -1,7 +1,10 @@
 import { useEffect, useRef, useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { FiCheck, FiEye, FiEyeOff } from "react-icons/fi";
 import { useAuth } from "../../context/AuthContext";
+import { loginRequest } from "../../services/authService";
+import LanguageSwitcher from "../../components/LanguageSwitcher/LanguageSwitcher";
 import "./Login.scss";
 
 const students = [
@@ -14,6 +17,8 @@ const students = [
 const Login = () => {
     const { t } = useTranslation();
     const { login } = useAuth();
+    const navigate = useNavigate();
+    const location = useLocation();
 
     const loginRef = useRef(null);
     const passwordRef = useRef(null);
@@ -21,8 +26,9 @@ const Login = () => {
     const [form, setForm] = useState({ login: "", password: "" });
     const [remember, setRemember] = useState(false);
     const [showPassword, setShowPassword] = useState(false);
+
+    const [isLoading, setIsLoading] = useState(false);
     const [error, setError] = useState("");
-    const [loading, setLoading] = useState(false);
 
     useEffect(() => {
         loginRef.current?.focus();
@@ -34,44 +40,25 @@ const Login = () => {
         if (error) setError("");
     };
 
-    const handleSubmit = async (e) => {
-        e.preventDefault();
-
-        if (!form.login.trim()) {
-            setError(t("login.errors.loginRequired"));
-            loginRef.current?.focus();
-            return;
-        }
-
-        if (!form.password) {
-            setError(t("login.errors.passwordRequired"));
-            passwordRef.current?.focus();
-            return;
-        }
-
+    const handleSubmit = async (event) => {
+        event.preventDefault();
+        setIsLoading(true);
         setError("");
-        setLoading(true);
 
         try {
-            // Muvaffaqiyatli bo'lsa PublicRoute o'zi "/" ga yo'naltiradi
-            await login({
-                login: form.login.trim(),
+            const data = await loginRequest({
+                login: form.login,
                 password: form.password,
-                remember,
+            });
+            login(data);
+            navigate(location.state?.from?.pathname || "/dashboard", {
+                replace: true,
             });
         } catch (err) {
-            const status = err?.response?.status;
-
-            if (status === 400 || status === 401) {
-                setError(t("login.errors.invalid"));
-            } else if (!err?.response) {
-                setError(t("login.errors.network"));
-            } else {
-                setError(t("login.errors.server"));
-            }
-
-            setLoading(false);
-            passwordRef.current?.focus();
+            console.error("Login xatosi:", err); // haqiqiy xatoni konsolda ko'rish uchun
+            setError(t("login.error"));
+        } finally {
+            setIsLoading(false);
         }
     };
 
@@ -88,6 +75,7 @@ const Login = () => {
                     <span className="login__brand-name">
                         {t("login.brand")}
                     </span>
+                    <LanguageSwitcher />
                 </div>
 
                 <div className="login__form-wrap">
@@ -181,9 +169,9 @@ const Login = () => {
                         <button
                             type="submit"
                             className="login__submit"
-                            disabled={loading}
+                            disabled={isLoading}
                         >
-                            {loading ? t("login.loading") : t("login.submit")}
+                            {isLoading ? t("login.loading") : t("login.submit")}
                         </button>
                     </form>
                 </div>

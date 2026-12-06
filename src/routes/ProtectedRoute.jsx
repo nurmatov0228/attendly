@@ -1,12 +1,11 @@
 import { Navigate, Outlet, useLocation } from "react-router-dom";
 import { useAuth } from "../context/AuthContext";
 
-// Faqat tizimga kirganlar uchun
 const ProtectedRoute = () => {
-    const { isAuth } = useAuth();
+    const { isAuthenticated } = useAuth();
     const location = useLocation();
 
-    if (!isAuth) {
+    if (!isAuthenticated) {
         return <Navigate to="/login" replace state={{ from: location }} />;
     }
 
