@@ -6,6 +6,7 @@ import ProtectedRoute from "./routes/ProtectedRoute";
 import PublicRoute from "./routes/PublicRoute";
 import Attendance from "./pages/Attendance/Attendance";
 import Report from "./pages/Report/Report";
+import Groups from "./pages/Groups/Groups";
 
 const App = () => (
     <Routes>
@@ -22,6 +23,7 @@ const App = () => (
                 <Route path="/dashboard" element={<Dashboard />} />
                 <Route path="/attendance" element={<Attendance />} />
                 <Route path="/reports" element={<Report />} />
+                <Route path="/groups" element={<Groups />} />
                 {/* keyingi sahifalar: /attendance, /reports, /groups, /students */}
             </Route>
         </Route>

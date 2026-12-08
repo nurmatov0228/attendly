@@ -193,5 +193,43 @@
             "Noyabr",
             "Dekabr"
         ]
+    },
+    "guruhlar": {
+        "title": "Guruhlar",
+        "subtitle": "{{groups}} ta guruh, {{students}} talaba",
+        "search": "Guruh qidirish",
+        "add": "Guruh qo'shish",
+        "students_other": "{{count}} talaba",
+        "subjects_other": "{{count}} ta fan",
+        "curator": "Kurator: {{name}}",
+        "average": "O'rtacha davomat",
+        "menu": {
+            "open": "Amallar",
+            "edit": "Tahrirlash",
+            "delete": "O'chirish"
+        },
+        "empty": "Guruh topilmadi",
+        "modal": {
+            "title": "Yangi guruh qo'shish",
+            "subtitle": "Guruh ma'lumotlarini to'ldiring",
+            "close": "Yopish",
+            "code": "Guruh kodi",
+            "codePlaceholder": "Masalan: FD-24",
+            "subjects": "Fanlar soni",
+            "subjectsPlaceholder": "Masalan: 5",
+            "name": "Guruh nomi",
+            "namePlaceholder": "Masalan: Frontend dasturlash",
+            "curator": "Kurator",
+            "curatorPlaceholder": "Kurator ismini kiriting yoki tanlang",
+            "cancel": "Bekor qilish",
+            "submit": "Guruh qo'shish",
+            "errors": {
+                "codeRequired": "Guruh kodini kiriting",
+                "codeExists": "Bunday kodli guruh allaqachon mavjud",
+                "nameRequired": "Guruh nomini kiriting",
+                "curatorRequired": "Kurator ismini kiriting",
+                "subjectsInvalid": "Fanlar soni 1 dan 20 gacha bo'lishi kerak"
+            }
+        }
     }
 }

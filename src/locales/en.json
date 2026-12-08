@@ -193,5 +193,45 @@
             "November",
             "December"
         ]
+    },
+    "guruhlar": {
+        "title": "Groups",
+        "subtitle": "{{groups}} groups, {{students}} students",
+        "search": "Search groups",
+        "add": "Add group",
+        "students_one": "{{count}} student",
+        "students_other": "{{count}} students",
+        "subjects_one": "{{count}} subject",
+        "subjects_other": "{{count}} subjects",
+        "curator": "Curator: {{name}}",
+        "average": "Average attendance",
+        "menu": {
+            "open": "Actions",
+            "edit": "Edit",
+            "delete": "Delete"
+        },
+        "empty": "No groups found",
+        "modal": {
+            "title": "Add new group",
+            "subtitle": "Fill in the group details",
+            "close": "Close",
+            "code": "Group code",
+            "codePlaceholder": "e.g. FD-24",
+            "subjects": "Number of subjects",
+            "subjectsPlaceholder": "e.g. 5",
+            "name": "Group name",
+            "namePlaceholder": "e.g. Frontend development",
+            "curator": "Curator",
+            "curatorPlaceholder": "Enter or select the curator's name",
+            "cancel": "Cancel",
+            "submit": "Add group",
+            "errors": {
+                "codeRequired": "Enter the group code",
+                "codeExists": "A group with this code already exists",
+                "nameRequired": "Enter the group name",
+                "curatorRequired": "Enter the curator's name",
+                "subjectsInvalid": "Number of subjects must be between 1 and 20"
+            }
+        }
     }
 }

@@ -193,5 +193,49 @@
             "ноябрь",
             "декабрь"
         ]
+    },
+    "guruhlar": {
+        "title": "Группы",
+        "subtitle": "Групп: {{groups}}, студентов: {{students}}",
+        "search": "Поиск групп",
+        "add": "Добавить группу",
+        "students_one": "{{count}} студент",
+        "students_few": "{{count}} студента",
+        "students_many": "{{count}} студентов",
+        "students_other": "{{count}} студентов",
+        "subjects_one": "{{count}} предмет",
+        "subjects_few": "{{count}} предмета",
+        "subjects_many": "{{count}} предметов",
+        "subjects_other": "{{count}} предметов",
+        "curator": "Куратор: {{name}}",
+        "average": "Средняя посещаемость",
+        "menu": {
+            "open": "Действия",
+            "edit": "Редактировать",
+            "delete": "Удалить"
+        },
+        "empty": "Группы не найдены",
+        "modal": {
+            "title": "Добавить новую группу",
+            "subtitle": "Заполните данные группы",
+            "close": "Закрыть",
+            "code": "Код группы",
+            "codePlaceholder": "Например: FD-24",
+            "subjects": "Количество предметов",
+            "subjectsPlaceholder": "Например: 5",
+            "name": "Название группы",
+            "namePlaceholder": "Например: Frontend-разработка",
+            "curator": "Куратор",
+            "curatorPlaceholder": "Введите или выберите имя куратора",
+            "cancel": "Отмена",
+            "submit": "Добавить группу",
+            "errors": {
+                "codeRequired": "Введите код группы",
+                "codeExists": "Группа с таким кодом уже существует",
+                "nameRequired": "Введите название группы",
+                "curatorRequired": "Введите имя куратора",
+                "subjectsInvalid": "Количество предметов должно быть от 1 до 20"
+            }
+        }
     }
 }
