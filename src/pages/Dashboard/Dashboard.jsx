@@ -12,6 +12,7 @@ import { dashboardData } from "./dashboardData";
 import "./Dashboard.scss";
 import LanguageSwitcher from "../../components/LanguageSwitcher/LanguageSwitcher";
 import { useAuth } from "../../context/AuthContext";
+import PageHeader from "../../components/PageHeader/PageHeader";
 
 /* ---------- Yordamchi qismlar ---------- */
 
@@ -179,63 +180,11 @@ const Dashboard = () => {
 
     return (
         <div className="dashboard">
-            {/* Header */}
-            <header className="dashboard__header">
-                <div className="dashboard__heading">
-                    <h1 className="dashboard__title">{t("dashboard.title")}</h1>
-                    <p className="dashboard__date">{dateText}</p>
-                </div>
-
-                <div className="dashboard__profile">
-                    <LanguageSwitcher />
-                    <div className="notify" ref={notifyRef}>
-                        <button
-                            type="button"
-                            className="notify__btn"
-                            aria-label={t("layout.notifications")}
-                            onClick={() => setIsNotifyOpen((prev) => !prev)}
-                        >
-                            <FiBell />
-                        </button>
-
-                        {isNotifyOpen && (
-                            <div className="notify__panel">
-                                <p className="notify__title">
-                                    {t("layout.notifications")}
-                                </p>
-                                {notifications.length === 0 ? (
-                                    <EmptyState
-                                        text={t("layout.noNotifications")}
-                                    />
-                                ) : (
-                                    <ul className="notify__list">
-                                        {notifications.map((item) => (
-                                            <li
-                                                key={item.id}
-                                                className="notify__item"
-                                            >
-                                                {item.text}
-                                            </li>
-                                        ))}
-                                    </ul>
-                                )}
-                            </div>
-                        )}
-                    </div>
-
-                    <span className="avatar avatar--blue avatar--lg">
-                        {getInitials(user.name)}
-                    </span>
-                    <div className="dashboard__user">
-                        <span className="dashboard__user-name">
-                            {user.name}
-                        </span>
-                        <span className="dashboard__user-role">
-                            {t(`layout.roles.${user.role}`)}
-                        </span>
-                    </div>
-                </div>
-            </header>
+            <PageHeader
+                className="dashboard__heading"
+                title={t("dashboard.title")}
+                subtitle={dateText}
+            />
 
             {/* Statistika kartalari */}
             <section className="stats">

@@ -144,5 +144,54 @@
         "saved": "Saqlandi",
         "saveError": "Saqlashda xatolik yuz berdi",
         "empty": "Bu guruhda talabalar yo'q"
+    },
+    "hisobot": {
+        "title": "Hisobot",
+        "subtitle": "Guruh va sana oralig'i bo'yicha davomat",
+        "filters": {
+            "group": "Guruh",
+            "subject": "Fan",
+            "allSubjects": "Barcha fanlar",
+            "from": "Dan",
+            "to": "Gacha",
+            "excel": "Excel"
+        },
+        "stats": {
+            "average": "O'rtacha davomat",
+            "averageHint": "Guruh bo'yicha",
+            "lessons": "Jami darslar",
+            "lessonsHint": "{{month}} oyida",
+            "atRisk": "Xavf ostidagilar",
+            "atRiskHint": "75% dan past davomat"
+        },
+        "table": {
+            "student": "Talaba",
+            "total": "Jami",
+            "came": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi",
+            "excused": "Sababli",
+            "attendance": "Davomat"
+        },
+        "pagination": {
+            "range": "{{from}}–{{to}} / {{total}} talaba",
+            "prev": "Oldingi",
+            "next": "Keyingi"
+        },
+        "empty": "Ma'lumot topilmadi",
+        "months": [
+            "Yanvar",
+            "Fevral",
+            "Mart",
+            "Aprel",
+            "May",
+            "Iyun",
+            "Iyul",
+            "Avgust",
+            "Sentabr",
+            "Oktabr",
+            "Noyabr",
+            "Dekabr"
+        ]
     }
 }

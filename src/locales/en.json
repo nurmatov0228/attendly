@@ -144,5 +144,54 @@
         "saved": "Saved",
         "saveError": "Could not save attendance",
         "empty": "There are no students in this group"
+    },
+    "hisobot": {
+        "title": "Report",
+        "subtitle": "Attendance by group and date range",
+        "filters": {
+            "group": "Group",
+            "subject": "Subject",
+            "allSubjects": "All subjects",
+            "from": "From",
+            "to": "To",
+            "excel": "Excel"
+        },
+        "stats": {
+            "average": "Average attendance",
+            "averageHint": "By group",
+            "lessons": "Total lessons",
+            "lessonsHint": "In {{month}}",
+            "atRisk": "At risk",
+            "atRiskHint": "Attendance below 75%"
+        },
+        "table": {
+            "student": "Student",
+            "total": "Total",
+            "came": "Present",
+            "absent": "Absent",
+            "late": "Late",
+            "excused": "Excused",
+            "attendance": "Attendance"
+        },
+        "pagination": {
+            "range": "{{from}}–{{to}} / {{total}} students",
+            "prev": "Previous",
+            "next": "Next"
+        },
+        "empty": "No data found",
+        "months": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ]
     }
 }
