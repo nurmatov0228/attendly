@@ -7,6 +7,7 @@ import PublicRoute from "./routes/PublicRoute";
 import Attendance from "./pages/Attendance/Attendance";
 import Report from "./pages/Report/Report";
 import Groups from "./pages/Groups/Groups";
+import Students from "./pages/Students/Students";
 
 const App = () => (
     <Routes>
@@ -24,7 +25,7 @@ const App = () => (
                 <Route path="/attendance" element={<Attendance />} />
                 <Route path="/reports" element={<Report />} />
                 <Route path="/groups" element={<Groups />} />
-                {/* keyingi sahifalar: /attendance, /reports, /groups, /students */}
+                <Route path="/students" element={<Students />} />
             </Route>
         </Route>
 

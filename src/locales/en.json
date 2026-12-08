@@ -233,5 +233,37 @@
                 "subjectsInvalid": "Number of subjects must be between 1 and 20"
             }
         }
+    },
+    "talabalar": {
+        "title": "Students",
+        "subtitle": "{{count}} students",
+        "search": "Search by name or phone",
+        "allGroups": "All groups",
+        "groupFilter": "Filter by group",
+        "add": "Add student",
+        "empty": "No students found",
+        "emptyHint": "Try changing the search term or the group filter",
+        "clear": "Clear filters",
+        "columns": {
+            "student": "Student",
+            "group": "Group",
+            "phone": "Phone",
+            "attendance": "Attendance",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "status": {
+            "active": "Active",
+            "risk": "At risk"
+        },
+        "actions": {
+            "edit": "Edit",
+            "delete": "Delete"
+        },
+        "range": "{{from}}–{{to}} / {{total}} students",
+        "pagination": {
+            "prev": "Previous page",
+            "next": "Next page"
+        }
     }
 }

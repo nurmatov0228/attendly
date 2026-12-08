@@ -231,5 +231,37 @@
                 "subjectsInvalid": "Fanlar soni 1 dan 20 gacha bo'lishi kerak"
             }
         }
+    },
+    "talabalar": {
+        "title": "Talabalar",
+        "subtitle": "{{count}} ta talaba",
+        "search": "Ism yoki telefon bo'yicha qidirish",
+        "allGroups": "Barcha guruhlar",
+        "groupFilter": "Guruh bo'yicha filtrlash",
+        "add": "Talaba qo'shish",
+        "empty": "Talaba topilmadi",
+        "emptyHint": "Qidiruv so'zini yoki guruh filtrini o'zgartirib ko'ring",
+        "clear": "Filtrlarni tozalash",
+        "columns": {
+            "student": "Talaba",
+            "group": "Guruh",
+            "phone": "Telefon",
+            "attendance": "Davomat",
+            "status": "Holat",
+            "actions": "Amallar"
+        },
+        "status": {
+            "active": "Faol",
+            "risk": "Xavf ostida"
+        },
+        "actions": {
+            "edit": "Tahrirlash",
+            "delete": "O'chirish"
+        },
+        "range": "{{from}}–{{to}} / {{total}} talaba",
+        "pagination": {
+            "prev": "Oldingi sahifa",
+            "next": "Keyingi sahifa"
+        }
     }
 }
