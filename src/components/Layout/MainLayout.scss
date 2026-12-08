@@ -1,0 +1,19 @@
+.layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  min-height: 100vh;
+  background: #f8fafc;
+
+  &__content {
+    min-width: 0;
+    padding: 28px 32px;
+  }
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+
+    &__content {
+      padding: 20px 16px 96px;
+    }
+  }
+}

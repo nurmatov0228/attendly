@@ -1,0 +1,269 @@
+{
+    "login": {
+        "brand": "Attendance",
+        "title": "Welcome back",
+        "subtitle": "Enter your login and password to sign in",
+        "loginLabel": "Login",
+        "loginPlaceholder": "Enter your login",
+        "passwordLabel": "Password",
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "remember": "Remember me",
+        "forgot": "Forgot password?",
+        "submit": "Sign in",
+        "loading": "Signing in...",
+        "help": "If you have trouble signing in, contact your administrator.",
+        "errors": {
+            "loginRequired": "Enter your login",
+            "passwordRequired": "Enter your password",
+            "invalid": "Incorrect login or password",
+            "network": "Could not connect to the server",
+            "server": "Server error, please try again later"
+        },
+        "promo": {
+            "title": "Take attendance in just a few minutes",
+            "text": "Groups, students and reports in one place."
+        },
+        "preview": {
+            "group": "Group {{name}}",
+            "lesson": "Web development, 08:30",
+            "allPresent": "All present",
+            "save": "Save"
+        },
+        "status": {
+            "present": "Present",
+            "absent": "Absent",
+            "late": "Late"
+        }
+    },
+    "layout": {
+        "nav": {
+            "dashboard": "Dashboard",
+            "takeAttendance": "Take attendance",
+            "reports": "Reports",
+            "groups": "Groups",
+            "students": "Students",
+            "logout": "Log out"
+        },
+        "roles": { "teacher": "Teacher" },
+        "notifications": "Notifications",
+        "noNotifications": "No new notifications"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "dateFormat": "{{weekday}}, {{month}} {{day}}, {{year}}",
+        "weekdays": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+        ],
+        "months": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ],
+        "empty": "No data yet",
+        "stats": {
+            "today": "Today's attendance",
+            "todayNote": "{{value}}% higher than yesterday",
+            "total": "Total students",
+            "totalNote": "In {{value}} groups",
+            "absent": "Absent",
+            "absentNote": "{{value}} fewer than yesterday",
+            "late": "Late",
+            "lateNote": "Same as yesterday"
+        },
+        "chart": {
+            "title": "Weekly attendance",
+            "subtitle": "Percentage of students present each day",
+            "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+        },
+        "absentees": {
+            "title": "Frequently absent",
+            "subtitle": "This month",
+            "times": "{{value}} times"
+        },
+        "lessons": {
+            "title": "Today's lessons",
+            "action": "Take attendance",
+            "time": "Time",
+            "group": "Group",
+            "subject": "Subject",
+            "attendance": "Attendance",
+            "status": "Status",
+            "pending": "Pending",
+            "marked": "Marked",
+            "unmarked": "Not marked",
+            "empty": "No lessons today"
+        }
+    },
+    "language": "Language",
+    "attendance": {
+        "title": "Take attendance",
+        "subtitle": "Choose a group, subject and date, then mark the students",
+        "filters": {
+            "group": "Group",
+            "subject": "Subject",
+            "date": "Date",
+            "markAll": "All present"
+        },
+        "table": {
+            "number": "№",
+            "student": "Student",
+            "status": "Status",
+            "note": "Note",
+            "notePlaceholder": "Add a note"
+        },
+        "status": {
+            "present": "Present",
+            "absent": "Absent",
+            "late": "Late",
+            "excused": "Excused"
+        },
+        "pagination": {
+            "info": "{{from}}–{{to}} / {{total}} students",
+            "prev": "Previous page",
+            "next": "Next page"
+        },
+        "total": "Total {{value}} students",
+        "save": "Save",
+        "saving": "Saving...",
+        "saved": "Saved",
+        "saveError": "Could not save attendance",
+        "empty": "There are no students in this group"
+    },
+    "hisobot": {
+        "title": "Report",
+        "subtitle": "Attendance by group and date range",
+        "filters": {
+            "group": "Group",
+            "subject": "Subject",
+            "allSubjects": "All subjects",
+            "from": "From",
+            "to": "To",
+            "excel": "Excel"
+        },
+        "stats": {
+            "average": "Average attendance",
+            "averageHint": "By group",
+            "lessons": "Total lessons",
+            "lessonsHint": "In {{month}}",
+            "atRisk": "At risk",
+            "atRiskHint": "Attendance below 75%"
+        },
+        "table": {
+            "student": "Student",
+            "total": "Total",
+            "came": "Present",
+            "absent": "Absent",
+            "late": "Late",
+            "excused": "Excused",
+            "attendance": "Attendance"
+        },
+        "pagination": {
+            "range": "{{from}}–{{to}} / {{total}} students",
+            "prev": "Previous",
+            "next": "Next"
+        },
+        "empty": "No data found",
+        "months": [
+            "January",
+            "February",
+            "March",
+            "April",
+            "May",
+            "June",
+            "July",
+            "August",
+            "September",
+            "October",
+            "November",
+            "December"
+        ]
+    },
+    "guruhlar": {
+        "title": "Groups",
+        "subtitle": "{{groups}} groups, {{students}} students",
+        "search": "Search groups",
+        "add": "Add group",
+        "students_one": "{{count}} student",
+        "students_other": "{{count}} students",
+        "subjects_one": "{{count}} subject",
+        "subjects_other": "{{count}} subjects",
+        "curator": "Curator: {{name}}",
+        "average": "Average attendance",
+        "menu": {
+            "open": "Actions",
+            "edit": "Edit",
+            "delete": "Delete"
+        },
+        "empty": "No groups found",
+        "modal": {
+            "title": "Add new group",
+            "subtitle": "Fill in the group details",
+            "close": "Close",
+            "code": "Group code",
+            "codePlaceholder": "e.g. FD-24",
+            "subjects": "Number of subjects",
+            "subjectsPlaceholder": "e.g. 5",
+            "name": "Group name",
+            "namePlaceholder": "e.g. Frontend development",
+            "curator": "Curator",
+            "curatorPlaceholder": "Enter or select the curator's name",
+            "cancel": "Cancel",
+            "submit": "Add group",
+            "errors": {
+                "codeRequired": "Enter the group code",
+                "codeExists": "A group with this code already exists",
+                "nameRequired": "Enter the group name",
+                "curatorRequired": "Enter the curator's name",
+                "subjectsInvalid": "Number of subjects must be between 1 and 20"
+            }
+        }
+    },
+    "talabalar": {
+        "title": "Students",
+        "subtitle": "{{count}} students",
+        "search": "Search by name or phone",
+        "allGroups": "All groups",
+        "groupFilter": "Filter by group",
+        "add": "Add student",
+        "empty": "No students found",
+        "emptyHint": "Try changing the search term or the group filter",
+        "clear": "Clear filters",
+        "columns": {
+            "student": "Student",
+            "group": "Group",
+            "phone": "Phone",
+            "attendance": "Attendance",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "status": {
+            "active": "Active",
+            "risk": "At risk"
+        },
+        "actions": {
+            "edit": "Edit",
+            "delete": "Delete"
+        },
+        "range": "{{from}}–{{to}} / {{total}} students",
+        "pagination": {
+            "prev": "Previous page",
+            "next": "Next page"
+        }
+    }
+}

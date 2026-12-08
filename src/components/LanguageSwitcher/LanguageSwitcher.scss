@@ -1,0 +1,51 @@
+$primary: #2563eb;
+$text: #0f172a;
+$muted: #64748b;
+$line: #e2e8f0;
+
+.lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 48px;
+  padding: 4px;
+  background: #fff;
+  border: 1px solid $line;
+  border-radius: 12px;
+
+  &__btn {
+    height: 100%;
+    padding: 0 12px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: $muted;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+
+    &:hover {
+      color: $text;
+    }
+
+    &--active {
+      background: $primary;
+      color: #fff;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  @media (max-width: 600px) {
+    height: 40px;
+
+    &__btn {
+      padding: 0 8px;
+      font-size: 13px;
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+    "login": {
+        "brand": "Davomat",
+        "title": "Xush kelibsiz",
+        "subtitle": "Tizimga kirish uchun login va parolingizni kiriting",
+        "loginLabel": "Login",
+        "loginPlaceholder": "Loginingizni kiriting",
+        "passwordLabel": "Parol",
+        "showPassword": "Parolni ko'rsatish",
+        "hidePassword": "Parolni yashirish",
+        "remember": "Meni eslab qol",
+        "forgot": "Parolni unutdingizmi?",
+        "submit": "Kirish",
+        "loading": "Kirilmoqda...",
+        "help": "Kirishda muammo bo'lsa, administratorga murojaat qiling.",
+        "errors": {
+            "loginRequired": "Loginingizni kiriting",
+            "passwordRequired": "Parolingizni kiriting",
+            "invalid": "Login yoki parol noto'g'ri",
+            "network": "Serverga ulanib bo'lmadi",
+            "server": "Serverda xatolik yuz berdi, keyinroq urinib ko'ring"
+        },
+        "promo": {
+            "title": "Davomatni bir necha daqiqada belgilang",
+            "text": "Guruhlar, talabalar va hisobotlar bir joyda."
+        },
+        "preview": {
+            "group": "{{name}} guruhi",
+            "lesson": "Web dasturlash, 08:30",
+            "allPresent": "Hammasi keldi",
+            "save": "Saqlash"
+        },
+        "status": {
+            "present": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi"
+        }
+    },
+    "layout": {
+        "nav": {
+            "dashboard": "Dashboard",
+            "takeAttendance": "Davomat olish",
+            "reports": "Hisobot",
+            "groups": "Guruhlar",
+            "students": "Talabalar",
+            "logout": "Chiqish"
+        },
+        "roles": { "teacher": "O'qituvchi" },
+        "notifications": "Bildirishnomalar",
+        "noNotifications": "Yangi bildirishnoma yo'q"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "dateFormat": "{{weekday}}, {{day}}-{{month}} {{year}}",
+        "weekdays": [
+            "Yakshanba",
+            "Dushanba",
+            "Seshanba",
+            "Chorshanba",
+            "Payshanba",
+            "Juma",
+            "Shanba"
+        ],
+        "months": [
+            "yanvar",
+            "fevral",
+            "mart",
+            "aprel",
+            "may",
+            "iyun",
+            "iyul",
+            "avgust",
+            "sentabr",
+            "oktabr",
+            "noyabr",
+            "dekabr"
+        ],
+        "empty": "Hozircha ma'lumot yo'q",
+        "stats": {
+            "today": "Bugungi davomat",
+            "todayNote": "Kechagidan {{value}}% yuqori",
+            "total": "Jami talabalar",
+            "totalNote": "{{value}} ta guruhda",
+            "absent": "Kelmaganlar",
+            "absentNote": "Kechagidan {{value}} ta kam",
+            "late": "Kech qolganlar",
+            "lateNote": "Kechagidek"
+        },
+        "chart": {
+            "title": "Haftalik davomat",
+            "subtitle": "Har kuni kelganlar foizi",
+            "days": ["Dush", "Sesh", "Chor", "Pay", "Jum", "Shan"]
+        },
+        "absentees": {
+            "title": "Ko'p qoldirayotganlar",
+            "subtitle": "Shu oy bo'yicha",
+            "times": "{{value}} marta"
+        },
+        "lessons": {
+            "title": "Bugungi darslar",
+            "action": "Davomat olish",
+            "time": "Vaqt",
+            "group": "Guruh",
+            "subject": "Fan",
+            "attendance": "Davomat",
+            "status": "Holat",
+            "pending": "Kutilmoqda",
+            "marked": "Belgilangan",
+            "unmarked": "Belgilanmagan",
+            "empty": "Bugun darslar yo'q"
+        }
+    },
+    "language": "Tilni tanlash",
+    "attendance": {
+        "title": "Davomat olish",
+        "subtitle": "Guruh, fan va sanani tanlab, talabalarni belgilang",
+        "filters": {
+            "group": "Guruh",
+            "subject": "Fan",
+            "date": "Sana",
+            "markAll": "Hammasi keldi"
+        },
+        "table": {
+            "number": "№",
+            "student": "Talaba",
+            "status": "Holat",
+            "note": "Izoh",
+            "notePlaceholder": "Izoh qo'shish"
+        },
+        "status": {
+            "present": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi",
+            "excused": "Sababli"
+        },
+        "pagination": {
+            "info": "{{from}}–{{to}} / {{total}} talaba",
+            "prev": "Oldingi sahifa",
+            "next": "Keyingi sahifa"
+        },
+        "total": "Jami {{value}} talaba",
+        "save": "Saqlash",
+        "saving": "Saqlanmoqda...",
+        "saved": "Saqlandi",
+        "saveError": "Saqlashda xatolik yuz berdi",
+        "empty": "Bu guruhda talabalar yo'q"
+    },
+    "hisobot": {
+        "title": "Hisobot",
+        "subtitle": "Guruh va sana oralig'i bo'yicha davomat",
+        "filters": {
+            "group": "Guruh",
+            "subject": "Fan",
+            "allSubjects": "Barcha fanlar",
+            "from": "Dan",
+            "to": "Gacha",
+            "excel": "Excel"
+        },
+        "stats": {
+            "average": "O'rtacha davomat",
+            "averageHint": "Guruh bo'yicha",
+            "lessons": "Jami darslar",
+            "lessonsHint": "{{month}} oyida",
+            "atRisk": "Xavf ostidagilar",
+            "atRiskHint": "75% dan past davomat"
+        },
+        "table": {
+            "student": "Talaba",
+            "total": "Jami",
+            "came": "Keldi",
+            "absent": "Kelmadi",
+            "late": "Kech qoldi",
+            "excused": "Sababli",
+            "attendance": "Davomat"
+        },
+        "pagination": {
+            "range": "{{from}}–{{to}} / {{total}} talaba",
+            "prev": "Oldingi",
+            "next": "Keyingi"
+        },
+        "empty": "Ma'lumot topilmadi",
+        "months": [
+            "Yanvar",
+            "Fevral",
+            "Mart",
+            "Aprel",
+            "May",
+            "Iyun",
+            "Iyul",
+            "Avgust",
+            "Sentabr",
+            "Oktabr",
+            "Noyabr",
+            "Dekabr"
+        ]
+    },
+    "guruhlar": {
+        "title": "Guruhlar",
+        "subtitle": "{{groups}} ta guruh, {{students}} talaba",
+        "search": "Guruh qidirish",
+        "add": "Guruh qo'shish",
+        "students_other": "{{count}} talaba",
+        "subjects_other": "{{count}} ta fan",
+        "curator": "Kurator: {{name}}",
+        "average": "O'rtacha davomat",
+        "menu": {
+            "open": "Amallar",
+            "edit": "Tahrirlash",
+            "delete": "O'chirish"
+        },
+        "empty": "Guruh topilmadi",
+        "modal": {
+            "title": "Yangi guruh qo'shish",
+            "subtitle": "Guruh ma'lumotlarini to'ldiring",
+            "close": "Yopish",
+            "code": "Guruh kodi",
+            "codePlaceholder": "Masalan: FD-24",
+            "subjects": "Fanlar soni",
+            "subjectsPlaceholder": "Masalan: 5",
+            "name": "Guruh nomi",
+            "namePlaceholder": "Masalan: Frontend dasturlash",
+            "curator": "Kurator",
+            "curatorPlaceholder": "Kurator ismini kiriting yoki tanlang",
+            "cancel": "Bekor qilish",
+            "submit": "Guruh qo'shish",
+            "errors": {
+                "codeRequired": "Guruh kodini kiriting",
+                "codeExists": "Bunday kodli guruh allaqachon mavjud",
+                "nameRequired": "Guruh nomini kiriting",
+                "curatorRequired": "Kurator ismini kiriting",
+                "subjectsInvalid": "Fanlar soni 1 dan 20 gacha bo'lishi kerak"
+            }
+        }
+    },
+    "talabalar": {
+        "title": "Talabalar",
+        "subtitle": "{{count}} ta talaba",
+        "search": "Ism yoki telefon bo'yicha qidirish",
+        "allGroups": "Barcha guruhlar",
+        "groupFilter": "Guruh bo'yicha filtrlash",
+        "add": "Talaba qo'shish",
+        "empty": "Talaba topilmadi",
+        "emptyHint": "Qidiruv so'zini yoki guruh filtrini o'zgartirib ko'ring",
+        "clear": "Filtrlarni tozalash",
+        "columns": {
+            "student": "Talaba",
+            "group": "Guruh",
+            "phone": "Telefon",
+            "attendance": "Davomat",
+            "status": "Holat",
+            "actions": "Amallar"
+        },
+        "status": {
+            "active": "Faol",
+            "risk": "Xavf ostida"
+        },
+        "actions": {
+            "edit": "Tahrirlash",
+            "delete": "O'chirish"
+        },
+        "range": "{{from}}–{{to}} / {{total}} talaba",
+        "pagination": {
+            "prev": "Oldingi sahifa",
+            "next": "Keyingi sahifa"
+        }
+    }
+}

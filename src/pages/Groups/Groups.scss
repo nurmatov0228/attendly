@@ -1,0 +1,387 @@
+$blue: #2563eb;
+$blue-dark: #1d4ed8;
+$green: #16a34a;
+$amber: #d97706;
+$red: #dc2626;
+$text: #0f172a;
+$muted: #64748b;
+$muted-light: #94a3b8;
+$border: #e2e8f0;
+$bg: #f8fafc;
+
+.guruhlar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+
+  // ---------- Sarlavha ----------
+  &__head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: $text;
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-size: 15px;
+    color: $muted;
+  }
+
+  // ---------- Qidiruv va qo'shish ----------
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    @media (max-width: 560px) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__search {
+    position: relative;
+    flex: 1;
+    max-width: 460px;
+    min-width: 0;
+
+    @media (max-width: 560px) {
+      max-width: none;
+    }
+  }
+
+  &__search-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: $muted-light;
+    pointer-events: none;
+  }
+
+  &__search-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 16px 0 44px;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: #fff;
+    font: inherit;
+    font-size: 15px;
+    color: $text;
+
+    &::placeholder {
+      color: $muted-light;
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba($blue, 0.35);
+      outline-offset: 1px;
+    }
+  }
+
+  &__add {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 10px;
+    background: $blue;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    svg {
+      font-size: 18px;
+    }
+
+    &:hover {
+      background: $blue-dark;
+    }
+  }
+
+  // ---------- Kartalar to'ri ----------
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+
+    @media (max-width: 1100px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (max-width: 680px) {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+  }
+
+  &__card {
+    background: #fff;
+    border: 1px solid $border;
+    border-radius: 16px;
+  }
+
+  &__card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 24px 24px 20px;
+    border-bottom: 1px solid $border;
+  }
+
+  &__card-info {
+    min-width: 0;
+  }
+
+  &__code {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: $text;
+  }
+
+  &__name {
+    margin: 4px 0 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 15px;
+    color: $muted;
+  }
+
+  &__card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px 24px 24px;
+  }
+
+  // ---------- Uch nuqta menyusi ----------
+  &__menu {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  &__dots {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 20px;
+    color: $muted-light;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+
+    &:hover,
+    &[aria-expanded='true'] {
+      background: $bg;
+      color: $text;
+    }
+  }
+
+  &__dropdown {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    z-index: 10;
+    min-width: 168px;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: #fff;
+    border: 1px solid $border;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba($text, 0.08);
+  }
+
+  &__dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font: inherit;
+    font-size: 14px;
+    color: $text;
+    text-align: left;
+    cursor: pointer;
+
+    svg {
+      font-size: 16px;
+      color: $muted;
+    }
+
+    &:hover {
+      background: $bg;
+    }
+
+    &--danger {
+      color: $red;
+
+      svg {
+        color: $red;
+      }
+    }
+  }
+
+  // ---------- Karta ichi ----------
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 40px;
+  }
+
+  &__meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: $text;
+
+    svg {
+      font-size: 18px;
+      color: $muted;
+    }
+  }
+
+  &__curator {
+    margin: 0;
+    font-size: 14px;
+    color: $muted;
+  }
+
+  &__rate {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 4px;
+  }
+
+  &__rate-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  &__rate-label {
+    font-size: 15px;
+    color: $muted;
+  }
+
+  &__percent {
+    font-size: 15px;
+    font-weight: 700;
+
+    &--good {
+      color: $green;
+    }
+
+    &--warn {
+      color: $amber;
+    }
+
+    &--bad {
+      color: $red;
+    }
+  }
+
+  // <progress> ishlatilgan: inline style kerak emas
+  &__progress {
+    width: 100%;
+    height: 8px;
+    border: 0;
+    border-radius: 999px;
+    background: $border;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+
+    &::-webkit-progress-bar {
+      background: $border;
+      border-radius: 999px;
+    }
+
+    &::-webkit-progress-value {
+      background: $green;
+      border-radius: 999px;
+    }
+
+    &::-moz-progress-bar {
+      background: $green;
+      border-radius: 999px;
+    }
+
+    &--warn {
+      &::-webkit-progress-value {
+        background: $amber;
+      }
+
+      &::-moz-progress-bar {
+        background: $amber;
+      }
+    }
+
+    &--bad {
+      &::-webkit-progress-value {
+        background: $red;
+      }
+
+      &::-moz-progress-bar {
+        background: $red;
+      }
+    }
+  }
+
+  // ---------- Bo'sh holat ----------
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 64px 24px;
+    background: #fff;
+    border: 1px solid $border;
+    border-radius: 16px;
+    color: $muted;
+  }
+
+  &__empty-icon {
+    font-size: 36px;
+    color: $muted-light;
+  }
+
+  &__empty-text {
+    margin: 0;
+    font-size: 15px;
+  }
+}

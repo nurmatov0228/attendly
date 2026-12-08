@@ -1,0 +1,571 @@
+$blue: #2563eb;
+$blue-dark: #1d4ed8;
+$green: #16a34a;
+$green-soft: #dcfce7;
+$amber: #d97706;
+$red: #dc2626;
+$red-soft: #fee2e2;
+$text: #0f172a;
+$muted: #64748b;
+$muted-light: #94a3b8;
+$border: #e2e8f0;
+$bg: #f8fafc;
+
+$columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1.8fr) minmax(0, 2.2fr)
+  minmax(0, 1.4fr) 88px;
+$mobile: 960px;
+
+.talabalar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  min-width: 0;
+
+  // ---------- Sarlavha ----------
+  &__head {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: $text;
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-size: 15px;
+    color: $muted;
+  }
+
+  // ---------- Qidiruv, filtr va qo'shish ----------
+  &__toolbar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    @media (max-width: 720px) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+
+  &__search {
+    position: relative;
+    flex: 1;
+    max-width: 460px;
+    min-width: 0;
+
+    @media (max-width: 720px) {
+      max-width: none;
+    }
+  }
+
+  &__search-icon {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: $muted-light;
+    pointer-events: none;
+  }
+
+  &__search-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 16px 0 44px;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: #fff;
+    font: inherit;
+    font-size: 15px;
+    color: $text;
+
+    &::placeholder {
+      color: $muted-light;
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba($blue, 0.35);
+      outline-offset: 1px;
+    }
+  }
+
+  &__select {
+    position: relative;
+    flex: 0 0 240px;
+    min-width: 0;
+
+    @media (max-width: 720px) {
+      flex: none;
+    }
+  }
+
+  &__select-input {
+    width: 100%;
+    height: 44px;
+    padding: 0 44px 0 16px;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: #fff;
+    font: inherit;
+    font-size: 15px;
+    color: $text;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+
+    &:focus-visible {
+      outline: 2px solid rgba($blue, 0.35);
+      outline-offset: 1px;
+    }
+  }
+
+  &__select-icon {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: $muted;
+    pointer-events: none;
+  }
+
+  &__add {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 44px;
+    margin-left: auto;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 10px;
+    background: $blue;
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    svg {
+      font-size: 18px;
+    }
+
+    &:hover {
+      background: $blue-dark;
+    }
+
+    @media (max-width: 720px) {
+      margin-left: 0;
+    }
+  }
+
+  // ---------- Jadval kartasi ----------
+  &__card {
+    background: #fff;
+    border: 1px solid $border;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  &__thead {
+    display: grid;
+    grid-template-columns: $columns;
+    align-items: center;
+    gap: 16px;
+    padding: 0 24px;
+    height: 52px;
+    background: $bg;
+    border-bottom: 1px solid $border;
+
+    @media (max-width: $mobile) {
+      display: none;
+    }
+  }
+
+  &__th {
+    font-size: 14px;
+    color: $muted;
+
+    &--right {
+      text-align: right;
+    }
+  }
+
+  &__row {
+    display: grid;
+    grid-template-columns: $columns;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 24px;
+    border-bottom: 1px solid $border;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    @media (max-width: $mobile) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-areas:
+        'student actions'
+        'group phone'
+        'rate rate'
+        'status status';
+      gap: 14px 16px;
+      padding: 18px 16px;
+    }
+  }
+
+  &__cell {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+
+    &--student {
+      @media (max-width: $mobile) {
+        grid-area: student;
+      }
+    }
+
+    &--group {
+      @media (max-width: $mobile) {
+        grid-area: group;
+      }
+    }
+
+    &--phone {
+      @media (max-width: $mobile) {
+        grid-area: phone;
+      }
+    }
+
+    &--rate {
+      @media (max-width: $mobile) {
+        grid-area: rate;
+      }
+    }
+
+    &--status {
+      @media (max-width: $mobile) {
+        grid-area: status;
+      }
+    }
+
+    &--actions {
+      justify-content: flex-end;
+      gap: 8px;
+
+      @media (max-width: $mobile) {
+        grid-area: actions;
+      }
+    }
+
+    &--group,
+    &--phone,
+    &--rate,
+    &--status {
+      @media (max-width: $mobile) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+      }
+    }
+  }
+
+  &__label {
+    display: none;
+    font-size: 13px;
+    color: $muted;
+
+    @media (max-width: $mobile) {
+      display: block;
+    }
+  }
+
+  &__value {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 15px;
+    color: $text;
+  }
+
+  // ---------- Talaba ----------
+  &__avatar {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+
+    &--blue {
+      background: #dbeafe;
+      color: $blue;
+    }
+
+    &--indigo {
+      background: #e0e7ff;
+      color: #4f46e5;
+    }
+
+    &--green {
+      background: $green-soft;
+      color: $green;
+    }
+
+    &--pink {
+      background: #fce7f3;
+      color: #db2777;
+    }
+
+    &--amber {
+      background: #fef3c7;
+      color: $amber;
+    }
+  }
+
+  &__name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 15px;
+    color: $text;
+  }
+
+  // ---------- Davomat ----------
+  &__rate {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  &__percent {
+    min-width: 44px;
+    font-size: 15px;
+    font-weight: 700;
+
+    &--good {
+      color: $green;
+    }
+
+    &--warn {
+      color: $amber;
+    }
+
+    &--bad {
+      color: $red;
+    }
+  }
+
+  // <progress> ishlatilgan: inline style kerak emas
+  &__progress {
+    flex: 1;
+    min-width: 0;
+    max-width: 240px;
+    height: 8px;
+    border: 0;
+    border-radius: 999px;
+    background: $border;
+    overflow: hidden;
+    appearance: none;
+    -webkit-appearance: none;
+
+    &::-webkit-progress-bar {
+      background: $border;
+      border-radius: 999px;
+    }
+
+    &::-webkit-progress-value {
+      background: $green;
+      border-radius: 999px;
+    }
+
+    &::-moz-progress-bar {
+      background: $green;
+      border-radius: 999px;
+    }
+
+    &--warn {
+      &::-webkit-progress-value {
+        background: $amber;
+      }
+
+      &::-moz-progress-bar {
+        background: $amber;
+      }
+    }
+
+    &--bad {
+      &::-webkit-progress-value {
+        background: $red;
+      }
+
+      &::-moz-progress-bar {
+        background: $red;
+      }
+    }
+  }
+
+  // ---------- Holat ----------
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 104px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    white-space: nowrap;
+
+    &--active {
+      background: $green-soft;
+      color: $green;
+    }
+
+    &--risk {
+      background: $red-soft;
+      color: $red;
+    }
+  }
+
+  // ---------- Amallar ----------
+  &__action {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    font-size: 18px;
+    color: $muted;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+
+    &:hover {
+      background: $bg;
+      color: $text;
+    }
+
+    &--danger {
+      color: $red;
+
+      &:hover {
+        background: $red-soft;
+        color: $red;
+      }
+    }
+  }
+
+  // ---------- Pastki qism ----------
+  &__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 24px;
+    border-top: 1px solid $border;
+
+    @media (max-width: $mobile) {
+      padding: 16px;
+    }
+  }
+
+  &__range {
+    margin: 0;
+    font-size: 14px;
+    color: $muted;
+  }
+
+  &__pager {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  &__pager-btn {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid $border;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 18px;
+    color: $text;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover:not(:disabled) {
+      background: $bg;
+    }
+
+    &:disabled {
+      color: $muted-light;
+      cursor: not-allowed;
+    }
+  }
+
+  // ---------- Bo'sh holat ----------
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 64px 24px;
+    color: $muted;
+    text-align: center;
+  }
+
+  &__empty-icon {
+    margin-bottom: 4px;
+    font-size: 36px;
+    color: $muted-light;
+  }
+
+  &__empty-text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: $text;
+  }
+
+  &__empty-hint {
+    margin: 0;
+    font-size: 14px;
+  }
+
+  &__reset {
+    height: 40px;
+    margin-top: 12px;
+    padding: 0 20px;
+    border: 1px solid $border;
+    border-radius: 10px;
+    background: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: $text;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover {
+      background: $bg;
+    }
+  }
+}
